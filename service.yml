@@ -13,12 +13,12 @@ labels:
 options:
 - version: '2026'
   default: true
-  tag: RELEASE.2026-11-12T00-00-00Z
+  tag: RELEASE.2026-12-07T07-00-00Z
 
 # The S3 API. Apps reach it inside the cluster; an app that hands out
 # presigned URLs to browsers, such as Plane, sends them through its own
 # address.
-  digest: sha256:c20d112390b9a9ce8c11b8af95ad35bcaa62f4759663c09c936cd8d2b511f329
+  digest: sha256:03a0c8c46c8d171499b7a7765aaea4e868b1efa6c2706b792f863ceffcf3a293
 endpoints:
 - name: silo
   ports:
